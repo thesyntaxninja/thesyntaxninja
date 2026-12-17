@@ -1,4 +1,4 @@
-![Greetings from The Syntax Ninja. A ninja in a red scarf at sunset. The binary spells “Hi.”](./greetings.svg)
+![Floating digits form a price chart and a neural network. A language model scores “Every word changes the odds of what follows.” Changing the period to a comma flips 134 bits in the hash.](./drift.svg)
 
 <!--
 **thesyntaxninja/thesyntaxninja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
